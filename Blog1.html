@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML - The Foundation of the Web</title>
+</head>
+<body>
+
+<h1>DYLAN C. GOZUN</h1>
+
+<ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="Blog1.html">BLOG 1</a></li>
+    <li><a href="Blog2.html">BLOG 2</a></li>
+    <li><a href="blog3.html">BLOG 3</a></li>
+</ul>
+
+<!-- here is the start of the subcontent -->
+
+<h2>Learning Cascading Style Sheet (CSS)</h2>
+
+<p>Posted by <strong>Dylan gozun</strong></p>
+
+<h3>What is Cascading Style Sheet or CSS?</h3>
+
+<p>
+Cascading Style Sheets (CSS) is a style sheet language used for specifying the presentation
+and styling of a document written in a markup language such as HTML or XML (including XML
+dialects such as SVG, MathML or XHTML). CSS is a cornerstone technology of the World Wide
+Web, alongside HTML and JavaScript.
+</p>
+
+<p>
+CSS is designed to enable the separation of content and presentation, including layout,
+colors, and fonts. This separation can improve content accessibility; provide more
+flexibility and control in the specification of presentation characteristics; enable
+multiple web pages to share formatting by specifying the relevant CSS in a separate
+.css file, which reduces complexity and repetition in the structural content; and enable
+the .css file to be cached to improve the page load speed between the pages that share the
+file and its formatting.
+</p>
+
+<p>
+The CSS specifications are maintained by the World Wide Web Consortium (W3C). Internet
+media type (MIME type) text/css is registered for use with CSS by RFC 2318 (March 1998).
+The W3C operates a free CSS validation service for CSS documents.
+</p>
+
+<h3>Style Sheet</h3>
+
+<p>
+A style sheet consists of a list of rules. Each rule or rule-set consists of one or more
+selectors, and a declaration block.
+</p>
+
+<h3>Selector</h3>
+
+<p>
+In CSS, selectors declare which part of the markup a style applies to by matching tags and
+attributes in the markup itself.
+</p>
+
+<h4>Selector types</h4>
+
+<p>Selectors may apply to the following:</p>
+
+<ul>
+    <li>all elements of a specific type, e.g. the second-level headers h2</li>
+    <li>elements specified by attribute, in particular:</li>
+</ul>
+
+<ul>
+    <li>
+        id: an identifier unique within the document, denoted in the selector language by
+        a hash prefix e.g. #id
+    </li>
+</ul>
+
+<ul>
+    <li>
+        class: an identifier that can annotate multiple elements in a document, denoted
+        by a dot prefix e.g. .classname (the phrase "CSS class", although sometimes used,
+        is a misnomer, as element classes—specified with the HTML class attribute—is a
+        markup feature that is distinct from browsers' CSS subsystem and the related
+        W3C/WHATWG standards work on document styles; see RDF and microformats for the
+        origins of the "class" system of the Web content model)
+    </li>
+</ul>
+
+<ul>
+    <li>elements depending on how they are placed relative to others in the document tree.</li>
+    <li>
+        Classes and IDs are case-sensitive, start with letters, and can include alphanumeric
+        characters, hyphens, and underscores. A class may apply to any number of instances
+        of any element. An ID may only be applied to a single element.
+    </li>
+</ul>
+
+<h3>Pseudo-classes</h3>
+
+<p>
+Pseudo-classes are used in CSS selectors to permit formatting based on information that is
+not contained in the document tree.
+</p>
+
+<p>
+One example of a widely used pseudo-class is :hover, which identifies content only when
+the user "points to" the visible element, usually by holding the mouse cursor over it.
+It is appended to a selector as in a:hover or #elementid:hover.
+</p>
+
+<p>
+A pseudo-class classifies document elements, such as :link or :visited, whereas a
+pseudo-element makes a selection that may consist of partial elements, such as
+::first-line or ::first-letter. Note the distinction between the double-colon notation
+used for pseudo-elements and the single-colon notation used for pseudo-classes.
+</p>
+
+<h3>Combinators</h3>
+
+<p>
+Multiple simple selectors may be joined using combinators to specify elements by location,
+element type, id, class, or any combination thereof. The order of the selectors is
+important.
+</p>
+
+<p>
+For example, div.myClass {color: red;} applies to all elements of class myClass that are
+inside div elements, whereas .myClass div {color: red;} applies to all div elements that
+are inside elements of class myClass. This is not to be confused with concatenated
+identifiers such as div.myClass {color: red;} which applies to div elements of class
+myClass.
+</p>
+
+<h3>Declaration Block</h3>
+
+<p>
+A declaration block consists of a pair of braces ({}) enclosing a semicolon-separated list
+of declarations.
+</p>
+
+<h3>Declaration</h3>
+
+<p>
+Each declaration itself consists of a property, a colon (:), and a value. Optional
+white-space may be around the declaration block, declarations, colons, and semi-colons
+for readability.
+</p>
+
+<h3>Properties</h3>
+
+<p>
+Properties are specified in the CSS standard. Each property has a set of possible values.
+Some properties can affect any type of element, and others apply only to particular
+groups of elements.
+</p>
+
+<h3>Values</h3>
+
+<p>
+Values may be keywords, such as "center" or "inherit", or numerical values, such as 200px,
+50vw or 80%.
+</p>
+
+<p>
+Color values can be specified with keywords (e.g. "red"), hexadecimal values (e.g.
+#FF0000 or #F00), RGB values (e.g. rgb(255, 0, 0)), RGBA values (e.g. rgba(255, 0, 0, 0.8)),
+or HSL / HSLA values.
+</p>
+
+<p>
+Non-zero numeric values representing linear measures must include a length unit.
+Absolute units include cm, in, mm, pc, and pt. Relative units include em, ex, and px.
+Additional units such as ch, rem, vh, vmax, vmin, and vw are proposed in later CSS
+specifications.
+</p>
+
+<!-- this is the end of the content -->
+
+
+<p>
+By doing a lot of practice, you will definitely experience errors and bugs in your code,
+but don't worry, you will overcome them all!
+</p>
+
+<h3>Subscribe to Our Newsletter</h3>
+
+<form>
+    <input type="email" placeholder="Your Email Address">
+    <input type="submit" value="Subscribe">
+</form>
+
+<h3>Related posts</h3>
+
+<ul>
+    <a href="Blog1.html"><li>
+        <strong>What is CSS?</strong><br>
+        By Dylan C. Gozun
+    </li></a>
+    <br>
+    <a href="Blog2.html"><li>
+        <strong>What is Javascript?</strong><br>
+        By Dylan C. Gozun
+    </li></a>
+    <br>
+    <a href="blog3.html"><li>
+        <strong>What is a Web Framework?<br></strong>
+        By Dylan C. Gozun
+    </li></a>
+</ul>
+
+<p>
+Copyright © 2030 by dylangozun All Rights Reserved.
+</p>
+
+</body>
+</html>
